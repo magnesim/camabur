@@ -33,7 +33,7 @@ The repository couples physical ocean transport simulations with a radioecologic
 ```text
 vefsnfjord/
 ├── bio_model/
-│   ├── bio_uptake02.py        # Main execution driver
+│   ├── bio_uptake.py        # Main execution driver
 │   ├── bio_uptake_tools.py    # Uptake solvers, data extraction, and plotting
 │   └── bio_input.yaml         # Configuration file
 ├── LICENSE
@@ -87,16 +87,16 @@ Edit `bio_model/bio_input.yaml` to set your run parameters:
 
 ## Usage
 
-Navigate to the `bio_model` directory and run `bio_uptake02.py`:
+Navigate to the `bio_model` directory and run `bio_uptake.py`:
 
 ```bash
 cd bio_model
 
 # Run with default config (bio_input.yaml)
-python bio_uptake02.py
+python bio_uptake.py
 
 # Run with a custom config file and verbose logging
-python bio_uptake02.py -f /path/to/custom_config.yaml --verbose
+python bio_uptake.py -f /path/to/custom_config.yaml --verbose
 ```
 
 ### CLI Arguments
